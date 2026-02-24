@@ -6,18 +6,16 @@
     <title>Manual de Identidad Visual — CO_ Arquitectura</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&family=Lora:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/cascadia-code@2111.01/cascadia-mono.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=20">
 </head>
 <body>
 
     <!-- Navigation -->
     <nav class="nav" id="nav">
         <div class="nav__logo">
-            <div class="nav__co-wrap">
-                <span class="nav__co">CO</span>
-                <span class="nav__underscore"></span>
-            </div>
+            <img src="SVG/Recurso 1.svg" alt="CO_ Arquitectura" class="nav__logo-img">
         </div>
         <button class="nav__toggle" id="navToggle" aria-label="Menú">
             <span></span><span></span><span></span>
@@ -28,13 +26,13 @@
             <li><a href="#personalidad" data-section="3">Personalidad</a></li>
             <li><a href="#logotipo" data-section="4">Logotipo</a></li>
             <li><a href="#proteccion" data-section="5">Protección</a></li>
-            <li><a href="#usos" data-section="6">Usos</a></li>
             <li><a href="#colores" data-section="7">Colores</a></li>
-            <li><a href="#tipografia-principal" data-section="8">Tipografía</a></li>
-            <li><a href="#tipografia-secundaria" data-section="9">Serif</a></li>
-            <li><a href="#tipografia-apoyo" data-section="10">Mono</a></li>
+            <li><a href="#tipografia-principal" data-section="8">Lexend</a></li>
+            <li><a href="#tipografia-secundaria" data-section="9">Cascadia Mono</a></li>
             <li><a href="#fotografia" data-section="11">Fotografía</a></li>
             <li><a href="#digital" data-section="12">Digital</a></li>
+            <li><a href="#plano-obra" data-section="13">Plano de Obra</a></li>
+            <li><a href="#presupuesto" data-section="14">Presupuesto</a></li>
         </ul>
     </nav>
 
@@ -42,20 +40,16 @@
     <div class="page-indicator" id="pageIndicator">
         <span class="page-indicator__current">01</span>
         <span class="page-indicator__separator">/</span>
-        <span class="page-indicator__total">12</span>
+        <span class="page-indicator__total">14</span>
     </div>
 
     <!-- ===================== SECCIÓN 1: INTRODUCCIÓN Y ESENCIA ===================== -->
 
     <!-- Pág 1: Portada -->
-    <section class="page page--cover" id="portada" data-page="1">
+    <section class="page page--cover" id="portada" data-page="1" style="background-color: #F0EBE3 !important;">
         <div class="page__content page__content--centered">
             <div class="cover__logo">
-                <div class="cover__co-wrap">
-                    <span class="cover__co"><span class="cover__c" id="coverC">C</span>O</span>
-                    <div class="cover__underscore" id="coverUnderscore"></div>
-                </div>
-                <div class="cover__tagline">ARQUITECTURA QUE ACOMPAÑA</div>
+                <img src="SVG/Recurso 1.svg" alt="CO_ Arquitectura" class="cover__logo-img" id="coverLogoImg">
             </div>
             <div class="cover__title">
                 <h1 class="cover__heading">MANUAL DE IDENTIDAD VISUAL</h1>
@@ -97,10 +91,8 @@
                             <div class="co-scroll__word"><span class="co-scroll__co">CO</span>OPERAR</div>
                         </div>
                         <div class="co-scroll__final" id="coFinal">
-                            <span class="co-scroll__final-c">C</span>O
-                            <div class="co-anim__underscore" id="coAnimLine"></div>
+                            <img src="SVG/Recurso 1.svg" alt="CO_ Arquitectura" class="co-scroll__final-img">
                         </div>
-                        <div class="co-anim__tagline" id="coAnimTagline">ARQUITECTURA QUE ACOMPAÑA</div>
                     </div>
                 </div>
             </div>
@@ -140,11 +132,10 @@
                         <h4 class="tono-box__title">TONO DE VOZ</h4>
                         <p class="body-serif">Profesional, seguro y didáctico. Transmite conocimiento sin ser distante. Busca generar confianza y entusiasmo por el proceso de transformación.</p>
                         <div class="tono-box__colors">
-                            <span class="tono-dot" style="background: var(--oliva)" title="Oliva"></span>
                             <span class="tono-dot" style="background: var(--bordo)" title="Bordó"></span>
-                            <span class="tono-dot" style="background: var(--grafito-oscuro)" title="Grafito"></span>
-                            <span class="tono-dot" style="background: var(--gris-cemento)" title="Cemento"></span>
                             <span class="tono-dot" style="background: var(--crema)" title="Crema"></span>
+                            <span class="tono-dot" style="background: var(--gris-cemento)" title="Gris"></span>
+                            <span class="tono-dot" style="background: var(--oliva)" title="Azul Marino"></span>
                         </div>
                     </div>
                 </div>
@@ -163,11 +154,7 @@
             <div class="logotipo__showcase">
                 <div class="logotipo__main">
                     <div class="logotipo__grid-bg">
-                        <div class="logo logo--showcase">
-                            <span class="logo__co">CO</span>
-                            <span class="logo__underscore"></span>
-                        </div>
-                        <span class="logo__tagline-showcase">ARQUITECTURA QUE ACOMPAÑA</span>
+                        <img src="SVG/Recurso 1.svg" alt="CO_ Arquitectura" class="logo-svg logo-svg--showcase">
                         <!-- Grid lines -->
                         <svg class="iso-grid" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid meet">
                             <defs>
@@ -185,66 +172,27 @@
                     <div class="analysis-item__icon">
                         <div class="bar-symbol"></div>
                     </div>
-                    <p class="body-serif">El guión bajo <strong>_</strong> representa la base, el cimiento. Es la línea horizontal que ancla las letras CO al suelo, como los fundamentos de toda construcción sólida.</p>
+                    <div>
+                        <p class="body-serif"><strong>Semicírculo - "C"</strong></p>
+                        <p class="body-serif">La mitad izquierda de un círculo construye la "C" de Co. Sugiere apertura, cercanía y disposición a acompañar: entrar en el proceso, escuchar y guiar sin imponerse.</p>
+                    </div>
                 </div>
                 <div class="analysis-item">
                     <div class="analysis-item__icon">
                         <div class="module-symbol"></div>
                     </div>
-                    <p class="body-serif">La tipografía bold ultra-gruesa de <strong>CO</strong> comunica solidez, presencia y confianza. La simplicidad de solo dos letras crea un símbolo memorable e inmediato.</p>
+                    <div>
+                        <p class="body-serif"><strong>Círculo - "O"</strong></p>
+                        <p class="body-serif">Un círculo completo forma la "O". Representa unidad, orden y continuidad: un proyecto que se entiende como un todo, con coherencia técnica y estética.</p>
+                    </div>
                 </div>
-            </div>
-            <!-- Logo variations -->
-            <div class="logotipo__variations">
-                <h3 class="subsection-title">Variantes de Color</h3>
-                <div class="logo-variants__grid">
-                    <div class="logo-variant logo-variant--oliva">
-                        <div class="logo logo--variant">
-                            <span class="logo__co">CO</span>
-                            <span class="logo__underscore"></span>
-                        </div>
-                        <span class="logo__tagline-variant">ARQUITECTURA QUE ACOMPAÑA</span>
-                        <span class="variant-label mono">Oliva Arquitectónico</span>
+                <div class="analysis-item">
+                    <div class="analysis-item__icon">
+                        <div class="bar-symbol"></div>
                     </div>
-                    <div class="logo-variant logo-variant--negro">
-                        <div class="logo logo--variant">
-                            <span class="logo__co">CO</span>
-                            <span class="logo__underscore"></span>
-                        </div>
-                        <span class="logo__tagline-variant">ARQUITECTURA QUE ACOMPAÑA</span>
-                        <span class="variant-label mono">Negro Principal</span>
-                    </div>
-                    <div class="logo-variant logo-variant--bordo">
-                        <div class="logo logo--variant">
-                            <span class="logo__co">CO</span>
-                            <span class="logo__underscore"></span>
-                        </div>
-                        <span class="logo__tagline-variant">ARQUITECTURA QUE ACOMPAÑA</span>
-                        <span class="variant-label mono">Bordó Ladrillo</span>
-                    </div>
-                    <div class="logo-variant logo-variant--gris">
-                        <div class="logo logo--variant">
-                            <span class="logo__co">CO</span>
-                            <span class="logo__underscore"></span>
-                        </div>
-                        <span class="logo__tagline-variant">ARQUITECTURA QUE ACOMPAÑA</span>
-                        <span class="variant-label mono">Gris Hormigón</span>
-                    </div>
-                    <div class="logo-variant logo-variant--oscuro">
-                        <div class="logo logo--variant">
-                            <span class="logo__co">CO</span>
-                            <span class="logo__underscore"></span>
-                        </div>
-                        <span class="logo__tagline-variant">ARQUITECTURA QUE ACOMPAÑA</span>
-                        <span class="variant-label mono">Grafito Oscuro</span>
-                    </div>
-                    <div class="logo-variant logo-variant--blanco">
-                        <div class="logo logo--variant">
-                            <span class="logo__co">CO</span>
-                            <span class="logo__underscore"></span>
-                        </div>
-                        <span class="logo__tagline-variant">ARQUITECTURA QUE ACOMPAÑA</span>
-                        <span class="variant-label mono">Negativo / Blanco</span>
+                    <div>
+                        <p class="body-serif"><strong>Unión geométrica</strong></p>
+                        <p class="body-serif">Ambas formas comparten la misma lógica y peso visual. La proximidad entre ellas comunica vínculo y colaboración: dos partes que se complementan para construir una identidad simple, moderna y confiable.</p>
                     </div>
                 </div>
             </div>
@@ -274,10 +222,7 @@
                             <div class="protection-demo__margin protection-demo__margin--left">
                                 <span class="mono protection-demo__label">x</span>
                             </div>
-                            <div class="logo logo--protection">
-                                <span class="logo__co">CO</span>
-                                <span class="logo__underscore"></span>
-                            </div>
+                            <img src="SVG/Recurso 1.svg" alt="CO_" class="logo-svg logo-svg--protection">
                         </div>
                         <p class="protection-note mono">x = altura de la letra "O" en "CO"</p>
                     </div>
@@ -286,17 +231,11 @@
                     <h3 class="subsection-title">Tamaño Mínimo</h3>
                     <div class="min-size-demos">
                         <div class="min-size-demo">
-                            <div class="logo logo--min-print">
-                                <span class="logo__co">CO</span>
-                                <span class="logo__underscore"></span>
-                            </div>
+                            <img src="SVG/Recurso 1.svg" alt="CO_" class="logo-svg logo-svg--min-print">
                             <span class="mono min-size-label">Impresión: 12mm ancho</span>
                         </div>
                         <div class="min-size-demo">
-                            <div class="logo logo--min-digital">
-                                <span class="logo__co">CO</span>
-                                <span class="logo__underscore"></span>
-                            </div>
+                            <img src="SVG/Recurso 1.svg" alt="CO_" class="logo-svg logo-svg--min-digital">
                             <span class="mono min-size-label">Digital: 48px ancho</span>
                         </div>
                     </div>
@@ -304,103 +243,6 @@
             </div>
         </div>
         <div class="page__number">Pág. 05</div>
-    </section>
-
-    <!-- Pág 6: Usos Correctos e Incorrectos -->
-    <section class="page page--usos" id="usos" data-page="6">
-        <div class="page__content">
-            <div class="section-label">SECCIÓN 2 — LOGOTIPO Y SISTEMA</div>
-            <h2 class="page__title">USOS DEL LOGOTIPO:<br>CLARIDAD Y CONSISTENCIA</h2>
-            <div class="usos__grid">
-                <div class="usos__col usos__col--do">
-                    <h3 class="usos__heading usos__heading--do">Usos Correctos</h3>
-                    <div class="uso-example uso-example--correct">
-                        <div class="uso-example__preview uso-example__preview--white">
-                            <div class="uso-logo uso-logo--negro">
-                                <span class="uso-logo__co">CO</span>
-                                <span class="uso-logo__line"></span>
-                                <span class="uso-logo__tag">ARQUITECTURA QUE ACOMPAÑA</span>
-                            </div>
-                        </div>
-                        <span class="uso-example__caption mono">Sobre fondo blanco — Negro principal</span>
-                    </div>
-                    <div class="uso-example uso-example--correct">
-                        <div class="uso-example__preview uso-example__preview--grey">
-                            <div class="uso-logo uso-logo--oliva">
-                                <span class="uso-logo__co">CO</span>
-                                <span class="uso-logo__line"></span>
-                                <span class="uso-logo__tag">ARQUITECTURA QUE ACOMPAÑA</span>
-                            </div>
-                        </div>
-                        <span class="uso-example__caption mono">Sobre fondo gris — Oliva arquitectónico</span>
-                    </div>
-                    <div class="uso-example uso-example--correct">
-                        <div class="uso-example__preview uso-example__preview--dark">
-                            <div class="uso-logo uso-logo--blanco">
-                                <span class="uso-logo__co">CO</span>
-                                <span class="uso-logo__line"></span>
-                                <span class="uso-logo__tag">ARQUITECTURA QUE ACOMPAÑA</span>
-                            </div>
-                        </div>
-                        <span class="uso-example__caption mono">Negativo sobre fondo oscuro</span>
-                    </div>
-                    <div class="uso-example uso-example--correct">
-                        <div class="uso-example__preview uso-example__preview--cream">
-                            <div class="uso-logo uso-logo--bordo">
-                                <span class="uso-logo__co">CO</span>
-                                <span class="uso-logo__line"></span>
-                                <span class="uso-logo__tag">ARQUITECTURA QUE ACOMPAÑA</span>
-                            </div>
-                        </div>
-                        <span class="uso-example__caption mono">Sobre fondo crema — Bordó ladrillo</span>
-                    </div>
-                </div>
-                <div class="usos__col usos__col--dont">
-                    <h3 class="usos__heading usos__heading--dont">Usos Incorrectos</h3>
-                    <div class="uso-example uso-example--incorrect">
-                        <div class="uso-example__preview uso-example__preview--white">
-                            <div class="uso-logo uso-logo--negro uso-logo--stretched">
-                                <span class="uso-logo__co">CO</span>
-                                <span class="uso-logo__line"></span>
-                            </div>
-                            <div class="uso-example__cross"></div>
-                        </div>
-                        <span class="uso-example__caption mono">No estirar ni comprimir</span>
-                    </div>
-                    <div class="uso-example uso-example--incorrect">
-                        <div class="uso-example__preview uso-example__preview--white">
-                            <div class="uso-logo uso-logo--negro uso-logo--rotated">
-                                <span class="uso-logo__co">CO</span>
-                                <span class="uso-logo__line"></span>
-                            </div>
-                            <div class="uso-example__cross"></div>
-                        </div>
-                        <span class="uso-example__caption mono">No rotar el logotipo</span>
-                    </div>
-                    <div class="uso-example uso-example--incorrect">
-                        <div class="uso-example__preview uso-example__preview--white">
-                            <div class="uso-logo uso-logo--negro uso-logo--shadow">
-                                <span class="uso-logo__co">CO</span>
-                                <span class="uso-logo__line"></span>
-                            </div>
-                            <div class="uso-example__cross"></div>
-                        </div>
-                        <span class="uso-example__caption mono">No aplicar sombras ni efectos 3D</span>
-                    </div>
-                    <div class="uso-example uso-example--incorrect">
-                        <div class="uso-example__preview uso-example__preview--gradient">
-                            <div class="uso-logo uso-logo--negro">
-                                <span class="uso-logo__co">CO</span>
-                                <span class="uso-logo__line"></span>
-                            </div>
-                            <div class="uso-example__cross"></div>
-                        </div>
-                        <span class="uso-example__caption mono">No usar sobre fondos con gradientes</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="page__number">Pág. 06</div>
     </section>
 
     <!-- ===================== SECCIÓN 3: COLOR Y TIPOGRAFÍA ===================== -->
@@ -414,43 +256,35 @@
                 <h3 class="subsection-title">Colores de Marca</h3>
                 <div class="color-swatches color-swatches--brand">
                     <div class="swatch">
-                        <div class="swatch__block" style="background-color: #3C3A2E;"></div>
-                        <div class="swatch__info">
-                            <span class="swatch__name">Oliva Arquitectónico</span>
-                            <span class="swatch__hex mono">#3C3A2E</span>
-                            <span class="swatch__desc">Materialidad, tierra, organicidad</span>
-                        </div>
-                    </div>
-                    <div class="swatch">
-                        <div class="swatch__block" style="background-color: #1A1A1A;"></div>
-                        <div class="swatch__info">
-                            <span class="swatch__name">Negro Absoluto</span>
-                            <span class="swatch__hex mono">#1A1A1A</span>
-                            <span class="swatch__desc">Solidez, presencia, autoridad</span>
-                        </div>
-                    </div>
-                    <div class="swatch">
                         <div class="swatch__block" style="background-color: #5C2A2A;"></div>
                         <div class="swatch__info">
-                            <span class="swatch__name">Bordó Ladrillo</span>
+                            <span class="swatch__name">Bordó</span>
                             <span class="swatch__hex mono">#5C2A2A</span>
-                            <span class="swatch__desc">Calidez, ladrillo, tradición</span>
+                            <span class="swatch__desc">Calidez, identidad, carácter</span>
                         </div>
                     </div>
                     <div class="swatch">
-                        <div class="swatch__block" style="background-color: #8A8A85;"></div>
+                        <div class="swatch__block swatch__block--border" style="background-color: #F0EBE3;"></div>
                         <div class="swatch__info">
-                            <span class="swatch__name">Gris Cemento</span>
-                            <span class="swatch__hex mono">#8A8A85</span>
-                            <span class="swatch__desc">Hormigón, neutralidad, equilibrio</span>
+                            <span class="swatch__name">Crema</span>
+                            <span class="swatch__hex mono">#F0EBE3</span>
+                            <span class="swatch__desc">Calidez, lienzo, amplitud</span>
                         </div>
                     </div>
                     <div class="swatch">
-                        <div class="swatch__block" style="background-color: #3D3D3B;"></div>
+                        <div class="swatch__block" style="background-color: #ADADAD;"></div>
                         <div class="swatch__info">
-                            <span class="swatch__name">Grafito Oscuro</span>
-                            <span class="swatch__hex mono">#3D3D3B</span>
-                            <span class="swatch__desc">Profundidad, sofisticación</span>
+                            <span class="swatch__name">Gris</span>
+                            <span class="swatch__hex mono">#ADADAD</span>
+                            <span class="swatch__desc">Neutralidad, equilibrio, hormigón</span>
+                        </div>
+                    </div>
+                    <div class="swatch">
+                        <div class="swatch__block" style="background-color: #1E3A5F;"></div>
+                        <div class="swatch__info">
+                            <span class="swatch__name">Azul Marino</span>
+                            <span class="swatch__hex mono">#1E3A5F</span>
+                            <span class="swatch__desc">Profundidad, confianza, solidez</span>
                         </div>
                     </div>
                 </div>
@@ -467,27 +301,11 @@
                         </div>
                     </div>
                     <div class="swatch">
-                        <div class="swatch__block swatch__block--border" style="background-color: #F5F3EF;"></div>
+                        <div class="swatch__block" style="background-color: #1A1A1A;"></div>
                         <div class="swatch__info">
-                            <span class="swatch__name">Crema Arena</span>
-                            <span class="swatch__hex mono">#F5F3EF</span>
-                            <span class="swatch__desc">Calidez, papel, lienzo</span>
-                        </div>
-                    </div>
-                    <div class="swatch">
-                        <div class="swatch__block" style="background-color: #D9D0D0;"></div>
-                        <div class="swatch__info">
-                            <span class="swatch__name">Gris Hormigón</span>
-                            <span class="swatch__hex mono">#D9D0D0</span>
-                            <span class="swatch__desc">Estabilidad, modernidad</span>
-                        </div>
-                    </div>
-                    <div class="swatch">
-                        <div class="swatch__block" style="background-color: #B6B5B5;"></div>
-                        <div class="swatch__info">
-                            <span class="swatch__name">Gris Piedra</span>
-                            <span class="swatch__hex mono">#B6B5B5</span>
-                            <span class="swatch__desc">Sombra, profundidad</span>
+                            <span class="swatch__name">Negro</span>
+                            <span class="swatch__hex mono">#1A1A1A</span>
+                            <span class="swatch__desc">Solidez, presencia, autoridad</span>
                         </div>
                     </div>
                 </div>
@@ -495,28 +313,24 @@
             <div class="colores__proporcion">
                 <h3 class="subsection-title">Proporción de Uso Recomendada</h3>
                 <div class="proportion-bar">
-                    <div class="proportion-bar__segment" style="width: 45%; background-color: #F5F3EF;" title="Crema Arena">
-                        <span class="proportion-bar__label">45%</span>
+                    <div class="proportion-bar__segment" style="width: 35%; background-color: #F0EBE3;" title="Crema">
+                        <span class="proportion-bar__label">35%</span>
                     </div>
-                    <div class="proportion-bar__segment" style="width: 20%; background-color: #D9D0D0;" title="Gris Hormigón">
+                    <div class="proportion-bar__segment" style="width: 25%; background-color: #5C2A2A; color: #fff;" title="Bordó">
+                        <span class="proportion-bar__label">25%</span>
+                    </div>
+                    <div class="proportion-bar__segment" style="width: 20%; background-color: #ADADAD;" title="Gris">
                         <span class="proportion-bar__label">20%</span>
                     </div>
-                    <div class="proportion-bar__segment" style="width: 15%; background-color: #1A1A1A; color: #fff;" title="Negro Absoluto">
-                        <span class="proportion-bar__label">15%</span>
-                    </div>
-                    <div class="proportion-bar__segment" style="width: 10%; background-color: #3C3A2E; color: #fff;" title="Oliva">
-                        <span class="proportion-bar__label mono" style="font-size: 0.6rem;">10%</span>
-                    </div>
-                    <div class="proportion-bar__segment" style="width: 10%; background-color: #5C2A2A; color: #fff;" title="Bordó">
-                        <span class="proportion-bar__label mono" style="font-size: 0.6rem;">10%</span>
+                    <div class="proportion-bar__segment" style="width: 20%; background-color: #1E3A5F; color: #fff;" title="Azul Marino">
+                        <span class="proportion-bar__label">20%</span>
                     </div>
                 </div>
                 <div class="proportion-legend">
-                    <span class="mono">Crema Arena 45%</span>
-                    <span class="mono">Gris Hormigón 20%</span>
-                    <span class="mono">Negro Absoluto 15%</span>
-                    <span class="mono">Oliva 10%</span>
-                    <span class="mono">Bordó 10%</span>
+                    <span class="mono">Crema 35%</span>
+                    <span class="mono">Bordó 25%</span>
+                    <span class="mono">Gris 20%</span>
+                    <span class="mono">Azul Marino 20%</span>
                 </div>
             </div>
         </div>
@@ -527,8 +341,8 @@
     <section class="page page--tipografia" id="tipografia-principal" data-page="8">
         <div class="page__content">
             <div class="section-label">SECCIÓN 3 — COLOR Y TIPOGRAFÍA</div>
-            <h2 class="page__title">TIPOGRAFÍA PRINCIPAL:<br>INTER <span class="page__title-note">(Helvetica Neue)</span></h2>
-            <p class="body-serif page__intro">Uso de Inter (alternativa de licencia abierta a Helvetica Neue) por su claridad y atemporalidad. Para títulos, subtítulos y encabezados de sección.</p>
+            <h2 class="page__title">TIPOGRAFÍA PRINCIPAL:<br>LEXEND</h2>
+            <p class="body-serif page__intro">Lexend es una familia tipográfica diseñada para mejorar la legibilidad. Su geometría limpia y proporciones equilibradas la hacen ideal para títulos, subtítulos y encabezados de sección.</p>
             <div class="tipo__showcase">
                 <div class="tipo__weight">
                     <span class="tipo__weight-label mono">Light — 300</span>
@@ -564,49 +378,18 @@
     <section class="page page--tipografia-sec" id="tipografia-secundaria" data-page="9">
         <div class="page__content">
             <div class="section-label">SECCIÓN 3 — COLOR Y TIPOGRAFÍA</div>
-            <h2 class="page__title">TIPOGRAFÍA SECUNDARIA:<br>LORA</h2>
-            <p class="body-serif page__intro">Serif de remates finos para aportar calidez y legibilidad a los textos largos. Ideal para la narrativa de los proyectos de transformación.</p>
+            <h2 class="page__title">TIPOGRAFÍA SECUNDARIA:<br>CASCADIA MONO</h2>
+            <p class="body-serif page__intro">Fuente monoespaciada de Microsoft, precisa y técnica. Ideal para datos, medidas, códigos de proyecto y textos que evocan planos arquitectónicos.</p>
             <div class="tipo__showcase tipo__showcase--serif">
                 <div class="tipo__weight">
                     <span class="tipo__weight-label mono">Regular — 400</span>
-                    <p class="tipo__sample-serif tipo__sample-serif--regular">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789</p>
-                    <p class="tipo__use-serif">Párrafos de contenido, descripciones de proyectos</p>
-                </div>
-                <div class="tipo__weight">
-                    <span class="tipo__weight-label mono">Italic — 400i</span>
-                    <p class="tipo__sample-serif tipo__sample-serif--italic">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789</p>
-                    <p class="tipo__use-serif" style="font-style: italic;">"Citas, énfasis, fragmentos inspiradores"</p>
-                </div>
-                <div class="tipo__weight">
-                    <span class="tipo__weight-label mono">Bold — 700</span>
-                    <p class="tipo__sample-serif tipo__sample-serif--bold">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789</p>
-                    <p class="tipo__use-serif" style="font-weight: 700;">Destacados dentro del texto editorial</p>
-                </div>
-            </div>
-            <div class="tipo__example-block">
-                <h3 class="subsection-title">Ejemplo de Uso Editorial</h3>
-                <div class="editorial-sample">
-                    <p class="editorial-sample__text">El edificio de la calle Güemes, construido en 1948, conservaba los huesos de una arquitectura noble: techos altos de 3.20m, pisos de pinotea originales y carpinterías de cedro que, bajo capas de pintura, guardaban un carácter irrepetible. <em>La intervención buscó revelar esa esencia, no ocultarla.</em> <strong>Cada decisión de diseño fue un diálogo entre lo que el espacio ya era y lo que podía llegar a ser.</strong></p>
-                </div>
-            </div>
-        </div>
-        <div class="page__number">Pág. 09</div>
-    </section>
-
-    <!-- Pág 10: Tipografía de Apoyo -->
-    <section class="page page--tipografia-mono" id="tipografia-apoyo" data-page="10">
-        <div class="page__content">
-            <div class="section-label">SECCIÓN 3 — COLOR Y TIPOGRAFÍA</div>
-            <h2 class="page__title">TIPOGRAFÍA DE APOYO:<br>JETBRAINS MONO <span class="page__title-note">(Cascadia Mono)</span></h2>
-            <p class="body-serif page__intro">Fuente monoespaciada para la precisión de datos técnicos y la evocación de planos arquitectónicos o códigos de programación.</p>
-            <div class="tipo__showcase tipo__showcase--mono">
-                <div class="tipo__weight">
-                    <span class="tipo__weight-label mono">Regular — 400</span>
                     <p class="tipo__sample-mono">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 !@#$%^&*()</p>
+                    <p class="tipo__use-serif">Datos técnicos, etiquetas, pies de foto, navegación</p>
                 </div>
                 <div class="tipo__weight">
                     <span class="tipo__weight-label mono">Bold — 700</span>
                     <p class="tipo__sample-mono tipo__sample-mono--bold">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>0123456789 !@#$%^&*()</p>
+                    <p class="tipo__use-serif">Destacados técnicos, secciones de referencia</p>
                 </div>
             </div>
             <div class="mono-examples">
@@ -624,25 +407,12 @@
                         <span class="mono-example__label">Presupuesto</span>
                         <span class="mono-example__value mono-example__value--accent">TOTAL: $12.850.000</span>
                     </div>
-                    <div class="mono-example">
-                        <span class="mono-example__label">Pie de Foto</span>
-                        <span class="mono-example__value">Cocina — Etapa 3 de 5 — 78% avance</span>
-                    </div>
                 </div>
             </div>
-            <div class="blueprint-accent">
-                <svg viewBox="0 0 200 100" class="blueprint-svg">
-                    <rect x="10" y="10" width="80" height="60" fill="none" stroke="#8A8A85" stroke-width="0.5"/>
-                    <rect x="110" y="10" width="80" height="60" fill="none" stroke="#8A8A85" stroke-width="0.5"/>
-                    <line x1="50" y1="10" x2="50" y2="70" stroke="#8A8A85" stroke-width="0.3" stroke-dasharray="3,3"/>
-                    <line x1="150" y1="10" x2="150" y2="70" stroke="#8A8A85" stroke-width="0.3" stroke-dasharray="3,3"/>
-                    <text x="50" y="85" text-anchor="middle" fill="#8A8A85" font-size="6" font-family="JetBrains Mono, monospace">4.20m</text>
-                    <text x="150" y="85" text-anchor="middle" fill="#8A8A85" font-size="6" font-family="JetBrains Mono, monospace">3.80m</text>
-                </svg>
-            </div>
         </div>
-        <div class="page__number">Pág. 10</div>
+        <div class="page__number">Pág. 09</div>
     </section>
+
 
     <!-- ===================== SECCIÓN 4: DIRECCIÓN DE ARTE ===================== -->
 
@@ -718,7 +488,7 @@
                         <!-- Carousel 1: Antes / Después -->
                         <div class="insta-carousel">
                             <div class="insta-carousel__header">
-                                <div class="insta-carousel__avatar">CO</div>
+                                <div class="insta-carousel__avatar"><img src="SVG/logo-formas.svg" alt="CO" class="insta-carousel__avatar-img"></div>
                                 <div class="insta-carousel__user">
                                     <span class="insta-carousel__username mono">co_arquitectura</span>
                                     <span class="insta-carousel__location mono">Córdoba Capital, Argentina</span>
@@ -742,7 +512,7 @@
                         <!-- Carousel 2: Inspiración -->
                         <div class="insta-carousel">
                             <div class="insta-carousel__header">
-                                <div class="insta-carousel__avatar">CO</div>
+                                <div class="insta-carousel__avatar"><img src="SVG/logo-formas.svg" alt="CO" class="insta-carousel__avatar-img"></div>
                                 <div class="insta-carousel__user">
                                     <span class="insta-carousel__username mono">co_arquitectura</span>
                                     <span class="insta-carousel__location mono">Inspiración</span>
@@ -767,10 +537,7 @@
                 <div class="ig-profile">
                     <div class="ig-profile__top">
                         <div class="ig-profile__avatar">
-                            <div class="ig-profile__avatar-logo">
-                                <span class="ig-profile__avatar-text">CO</span>
-                                <span class="ig-profile__avatar-underscore"></span>
-                            </div>
+                            <img src="SVG/logo-formas.svg" alt="CO" class="ig-profile__avatar-svg">
                         </div>
                         <div class="ig-profile__stats">
                             <div class="ig-profile__stat">
@@ -829,30 +596,30 @@
                 <div class="ig-feed">
                     <!-- Row 1 -->
                     <div class="ig-post ig-post--photo ig-post--arch1"></div>
-                    <div class="ig-post ig-post--text">
+                    <div class="ig-post ig-post--text ig-post--text-bordo">
                         <span class="ig-post__small-text mono">CO_ Arquitectura presenta</span>
                         <span class="ig-post__big-text">Sobre<br>Proceso.</span>
                     </div>
                     <div class="ig-post ig-post--photo ig-post--detail1"></div>
                     <!-- Row 2 -->
-                    <div class="ig-post ig-post--text ig-post--text-dark">
+                    <div class="ig-post ig-post--text ig-post--text-azul">
                         <span class="ig-post__small-text mono">Reciclaje Nueva Córdoba</span>
                         <span class="ig-post__big-text">Antes /<br>Después.</span>
                     </div>
                     <div class="ig-post ig-post--photo ig-post--material"></div>
-                    <div class="ig-post ig-post--text">
+                    <div class="ig-post ig-post--text ig-post--text-crema">
                         <span class="ig-post__small-text mono">Filosofía de diseño</span>
                         <span class="ig-post__big-text">Sobre<br>Espacio.</span>
                     </div>
                     <!-- Row 3 -->
                     <div class="ig-post ig-post--photo ig-post--arch2"></div>
                     <div class="ig-post ig-post--photo ig-post--hands"></div>
-                    <div class="ig-post ig-post--text ig-post--text-dark">
+                    <div class="ig-post ig-post--text ig-post--text-negro">
                         <span class="ig-post__small-text mono">Materiales nobles</span>
                         <span class="ig-post__big-text">Sobre<br>Textura.</span>
                     </div>
                     <!-- Row 4 -->
-                    <div class="ig-post ig-post--text">
+                    <div class="ig-post ig-post--text ig-post--text-crema">
                         <span class="ig-post__small-text mono">Inversión inteligente</span>
                         <span class="ig-post__big-text">Sobre<br>Valor.</span>
                     </div>
@@ -868,7 +635,7 @@
                         <!-- Carousel 3: Detalles -->
                         <div class="insta-carousel">
                             <div class="insta-carousel__header">
-                                <div class="insta-carousel__avatar">CO</div>
+                                <div class="insta-carousel__avatar"><img src="SVG/logo-formas.svg" alt="CO" class="insta-carousel__avatar-img"></div>
                                 <div class="insta-carousel__user">
                                     <span class="insta-carousel__username mono">co_arquitectura</span>
                                     <span class="insta-carousel__location mono">Detalles constructivos</span>
@@ -890,7 +657,7 @@
                         <!-- Carousel 4: Proyecto highlight -->
                         <div class="insta-carousel">
                             <div class="insta-carousel__header">
-                                <div class="insta-carousel__avatar">CO</div>
+                                <div class="insta-carousel__avatar"><img src="SVG/logo-formas.svg" alt="CO" class="insta-carousel__avatar-img"></div>
                                 <div class="insta-carousel__user">
                                     <span class="insta-carousel__username mono">co_arquitectura</span>
                                     <span class="insta-carousel__location mono">Obra destacada</span>
@@ -915,14 +682,256 @@
     </section>
 
 
+    <!-- ===================== SECCIÓN 6: PAPELERÍA ===================== -->
+
+    <!-- Pág 13: Plano de Obra -->
+    <section class="page page--plano" id="plano-obra" data-page="13">
+        <div class="page__content">
+            <div class="section-label">SECCIÓN 6 — PAPELERÍA CORPORATIVA</div>
+            <h2 class="page__title">PLANO DE OBRA:<br>DOCUMENTACIÓN TÉCNICA</h2>
+            <div class="plano-showcase">
+                <div class="plano-doc">
+                    <!-- Header -->
+                    <div class="plano-doc__header">
+                        <div class="plano-doc__logo">
+                            <img src="SVG/Recurso 1.svg" alt="CO_ Arquitectura" class="plano-doc__logo-img">
+                        </div>
+                        <div class="plano-doc__title-block">
+                            <span class="plano-doc__title">PLANO DE OBRA</span>
+                            <span class="plano-doc__subtitle">Independencia 553 — Mejora integral</span>
+                        </div>
+                    </div>
+                    <div class="plano-doc__divider"></div>
+                    <!-- Plano area: large blank space -->
+                    <div class="plano-doc__area">
+                        <div class="plano-doc__placeholder">
+                            <svg class="plano-doc__icon" viewBox="0 0 80 80" width="48" height="48">
+                                <rect x="8" y="12" width="64" height="56" fill="none" stroke="#ADADAD" stroke-width="1.5" rx="2"/>
+                                <line x1="8" y1="28" x2="72" y2="28" stroke="#ADADAD" stroke-width="0.8" stroke-dasharray="4 3"/>
+                                <line x1="8" y1="44" x2="72" y2="44" stroke="#ADADAD" stroke-width="0.8" stroke-dasharray="4 3"/>
+                                <line x1="28" y1="12" x2="28" y2="68" stroke="#ADADAD" stroke-width="0.8" stroke-dasharray="4 3"/>
+                                <line x1="52" y1="12" x2="52" y2="68" stroke="#ADADAD" stroke-width="0.8" stroke-dasharray="4 3"/>
+                                <rect x="30" y="30" width="20" height="12" fill="none" stroke="#5C292A" stroke-width="1.2"/>
+                                <line x1="30" y1="46" x2="50" y2="46" stroke="#5C292A" stroke-width="1"/>
+                                <circle cx="60" cy="22" r="4" fill="none" stroke="#1E3A5F" stroke-width="1"/>
+                            </svg>
+                            <span class="plano-doc__placeholder-text mono">Insertar plano de obra</span>
+                        </div>
+                    </div>
+                    <!-- Footer info bar -->
+                    <div class="plano-doc__info-bar">
+                        <div class="plano-doc__info-item">
+                            <span class="plano-doc__info-label">Obra</span>
+                            <span class="plano-doc__info-value">Independencia 553</span>
+                        </div>
+                        <div class="plano-doc__info-item">
+                            <span class="plano-doc__info-label">Superficie</span>
+                            <span class="plano-doc__info-value">65 m²</span>
+                        </div>
+                        <div class="plano-doc__info-item">
+                            <span class="plano-doc__info-label">Dir. Técnica</span>
+                            <span class="plano-doc__info-value">Arq. Emilia Baralle</span>
+                        </div>
+                        <div class="plano-doc__info-item">
+                            <span class="plano-doc__info-label">Escala</span>
+                            <span class="plano-doc__info-value">1:50</span>
+                        </div>
+                    </div>
+                    <div class="plano-doc__footer-bar"></div>
+                </div>
+            </div>
+        </div>
+        <div class="page__number">Pág. 13</div>
+    </section>
+
+    <!-- Pág 14: Hoja de Presupuesto -->
+    <section class="page page--presupuesto" id="presupuesto" data-page="14">
+        <div class="page__content">
+            <div class="section-label">SECCIÓN 6 — PAPELERÍA CORPORATIVA</div>
+            <h2 class="page__title">HOJA DE PRESUPUESTO:<br>DOCUMENTO COMERCIAL</h2>
+            <div class="presupuesto-showcase">
+                <!-- Document mockup -->
+                <div class="presupuesto-doc">
+                    <!-- Header -->
+                    <div class="presupuesto-doc__header">
+                        <div class="presupuesto-doc__logo">
+                            <img src="SVG/Recurso 1.svg" alt="CO_ Arquitectura" class="presupuesto-doc__logo-img">
+                        </div>
+                        <div class="presupuesto-doc__title-block">
+                            <span class="presupuesto-doc__title">PRESUPUESTO</span>
+                            <span class="presupuesto-doc__subtitle">Mejora integral de departamento</span>
+                        </div>
+                    </div>
+                    <div class="presupuesto-doc__divider"></div>
+                    <!-- Project info -->
+                    <div class="presupuesto-doc__info">
+                        <div class="presupuesto-doc__info-row">
+                            <div class="presupuesto-doc__info-item">
+                                <span class="presupuesto-doc__info-label">Fecha</span>
+                                <span class="presupuesto-doc__info-value">20 / 01 / 2026</span>
+                            </div>
+                            <div class="presupuesto-doc__info-item">
+                                <span class="presupuesto-doc__info-label">Cliente</span>
+                                <span class="presupuesto-doc__info-value">Facu Centeno</span>
+                            </div>
+                        </div>
+                        <div class="presupuesto-doc__info-row">
+                            <div class="presupuesto-doc__info-item">
+                                <span class="presupuesto-doc__info-label">Obra</span>
+                                <span class="presupuesto-doc__info-value">Independencia 553</span>
+                            </div>
+                            <div class="presupuesto-doc__info-item">
+                                <span class="presupuesto-doc__info-label">Superficie</span>
+                                <span class="presupuesto-doc__info-value">65 m²</span>
+                            </div>
+                        </div>
+                        <div class="presupuesto-doc__info-row">
+                            <div class="presupuesto-doc__info-item presupuesto-doc__info-item--full">
+                                <span class="presupuesto-doc__info-label">Dir. Técnica y Diseño</span>
+                                <span class="presupuesto-doc__info-value">Arq. Emilia Baralle</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Table: Scope of work -->
+                    <div class="presupuesto-doc__section-title">Alcance de Obra</div>
+                    <div class="presupuesto-doc__table">
+                        <div class="presupuesto-doc__table-header">
+                            <span class="presupuesto-doc__th presupuesto-doc__th--item">Item</span>
+                            <span class="presupuesto-doc__th presupuesto-doc__th--concept">Concepto</span>
+                            <span class="presupuesto-doc__th presupuesto-doc__th--u">U</span>
+                            <span class="presupuesto-doc__th presupuesto-doc__th--cant">Cant.</span>
+                            <span class="presupuesto-doc__th presupuesto-doc__th--price">Unitario</span>
+                            <span class="presupuesto-doc__th presupuesto-doc__th--subtotal">Subtotal</span>
+                        </div>
+                        <!-- Group: Albañilería -->
+                        <div class="presupuesto-doc__group-title">Albañilería General</div>
+                        <div class="presupuesto-doc__table-row">
+                            <span class="presupuesto-doc__td presupuesto-doc__td--item">1.1</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--concept">Retiro de artefactos sanitarios</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--u">U</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--cant">1,00</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--price">—</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--subtotal">—</span>
+                        </div>
+                        <div class="presupuesto-doc__table-row">
+                            <span class="presupuesto-doc__td presupuesto-doc__td--item">1.2</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--concept">Retiro de mobiliario anterior</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--u">U</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--cant">1,00</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--price">—</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--subtotal">—</span>
+                        </div>
+                        <div class="presupuesto-doc__table-row">
+                            <span class="presupuesto-doc__td presupuesto-doc__td--item">1.3</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--concept">Retiro de escombros y limpieza</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--u">U</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--cant">1,00</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--price">—</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--subtotal">—</span>
+                        </div>
+                        <!-- Group: Agua -->
+                        <div class="presupuesto-doc__group-title">Agua Fría y Caliente — Termofusión</div>
+                        <div class="presupuesto-doc__table-row">
+                            <span class="presupuesto-doc__td presupuesto-doc__td--item">3.1</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--concept">Caños 20mm fusión</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--u">U</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--cant">4,00</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--price">$5.500</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--subtotal">$22.000</span>
+                        </div>
+                        <div class="presupuesto-doc__table-row">
+                            <span class="presupuesto-doc__td presupuesto-doc__td--item">3.2</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--concept">Codo 90° 20mm fusión</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--u">U</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--cant">20,00</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--price">$627</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--subtotal">$12.540</span>
+                        </div>
+                        <div class="presupuesto-doc__table-row">
+                            <span class="presupuesto-doc__td presupuesto-doc__td--item">3.3</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--concept">Cupla 1/2 fusión</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--u">U</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--cant">3,00</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--price">$2.200</span>
+                            <span class="presupuesto-doc__td presupuesto-doc__td--subtotal">$6.600</span>
+                        </div>
+                        <!-- Fade/ellipsis to show doc continues -->
+                        <div class="presupuesto-doc__table-fade">
+                            <span class="presupuesto-doc__td presupuesto-doc__td--ellipsis">···</span>
+                        </div>
+                    </div>
+                    <!-- Summary: Mano de Obra -->
+                    <div class="presupuesto-doc__section-title">Resumen — Mano de Obra</div>
+                    <div class="presupuesto-doc__summary">
+                        <div class="presupuesto-doc__summary-row">
+                            <span class="presupuesto-doc__summary-label">Albañilería</span>
+                            <span class="presupuesto-doc__summary-value">$3.400.000</span>
+                        </div>
+                        <div class="presupuesto-doc__summary-row">
+                            <span class="presupuesto-doc__summary-label">Plomería</span>
+                            <span class="presupuesto-doc__summary-value">$1.640.000</span>
+                        </div>
+                        <div class="presupuesto-doc__summary-row">
+                            <span class="presupuesto-doc__summary-label">Electricidad</span>
+                            <span class="presupuesto-doc__summary-value">$200.000</span>
+                        </div>
+                        <div class="presupuesto-doc__summary-row">
+                            <span class="presupuesto-doc__summary-label">Carpintería</span>
+                            <span class="presupuesto-doc__summary-value">$1.850.000</span>
+                        </div>
+                        <div class="presupuesto-doc__summary-row">
+                            <span class="presupuesto-doc__summary-label">Pintura y Terminaciones</span>
+                            <span class="presupuesto-doc__summary-value">$450.000</span>
+                        </div>
+                        <div class="presupuesto-doc__summary-row">
+                            <span class="presupuesto-doc__summary-label">Pulido e Hidrolaqueado</span>
+                            <span class="presupuesto-doc__summary-value">$960.000</span>
+                        </div>
+                    </div>
+                    <!-- Totals -->
+                    <div class="presupuesto-doc__totals">
+                        <div class="presupuesto-doc__total-row">
+                            <span class="presupuesto-doc__total-label">Sub-Total Mano de Obra</span>
+                            <span class="presupuesto-doc__total-value">$9.394.900</span>
+                        </div>
+                        <div class="presupuesto-doc__total-row">
+                            <span class="presupuesto-doc__total-label">Sub-Total Materiales</span>
+                            <span class="presupuesto-doc__total-value">$3.439.395</span>
+                        </div>
+                        <div class="presupuesto-doc__total-row presupuesto-doc__total-row--main">
+                            <span class="presupuesto-doc__total-label">Total en Obra</span>
+                            <span class="presupuesto-doc__total-value">$12.834.295</span>
+                        </div>
+                        <div class="presupuesto-doc__total-row presupuesto-doc__total-row--imp">
+                            <span class="presupuesto-doc__total-label">Imprevistos (15%)</span>
+                            <span class="presupuesto-doc__total-value">$2.022.599</span>
+                        </div>
+                        <div class="presupuesto-doc__total-row presupuesto-doc__total-row--final">
+                            <span class="presupuesto-doc__total-label">Total</span>
+                            <span class="presupuesto-doc__total-value">$14.856.894</span>
+                        </div>
+                    </div>
+                    <!-- Footer note -->
+                    <div class="presupuesto-doc__footer">
+                        <p class="presupuesto-doc__note">*Este monto corresponde solo al costo de obra, no incluye honorarios profesionales que se calculan en base al 18% del total gastado.</p>
+                        <div class="presupuesto-doc__footer-bar"></div>
+                        <div class="presupuesto-doc__footer-info">
+                            <span>CO_ Arquitectura</span>
+                            <span>Córdoba Capital, Argentina</span>
+                            <span>co.arquitectura@email.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="page__number">Pág. 14</div>
+    </section>
+
     <!-- Footer -->
     <footer class="footer">
         <div class="footer__inner">
             <div class="footer__logo">
-                <div class="footer__co-wrap">
-                    <span class="footer__co">CO</span>
-                    <span class="footer__underscore"></span>
-                </div>
+                <img src="SVG/Recurso 1.svg" alt="CO_ Arquitectura" class="footer__logo-img">
             </div>
             <p class="footer__text mono">Manual de Identidad Visual — 2024</p>
             <p class="footer__text mono">Documento confidencial. Uso interno y de agencia.</p>

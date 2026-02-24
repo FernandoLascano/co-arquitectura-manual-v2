@@ -151,8 +151,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const coAnim = document.getElementById('coAnim');
     const coScroll = document.getElementById('coScroll');
     const coFinal = document.getElementById('coFinal');
-    const coAnimLine = document.getElementById('coAnimLine');
-    const coAnimTagline = document.getElementById('coAnimTagline');
+    const coAnimLine = document.getElementById('coAnimLine'); // may not exist
+    const coAnimTagline = document.getElementById('coAnimTagline'); // may not exist
 
     if (coAnim && coScroll) {
         const words = coScroll.querySelectorAll('.co-scroll__word');
@@ -193,22 +193,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 setTimeout(() => {
                     coScroll.style.display = 'none';
 
-                    // Reveal final CO from blur
+                    // Reveal final logo SVG
                     coFinal.classList.add('show');
-
-                    setTimeout(() => {
-                        // Set underscore width to match C
-                        const cLetter = coFinal.querySelector('.co-scroll__final-c');
-                        if (cLetter) {
-                            coAnimLine.style.width = cLetter.getBoundingClientRect().width + 'px';
-                        }
-                        coAnimLine.classList.add('show');
-
-                        setTimeout(() => {
-                            coAnimTagline.classList.add('show');
-                            animFinished = true;
-                        }, 400);
-                    }, 700);
+                    animFinished = true;
                 }, 1000);
             }
         }
